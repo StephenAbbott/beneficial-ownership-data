@@ -1,0 +1,38 @@
+# Library: beneficial ownership reports and presentations
+
+A catalogue of reports, policy briefs and presentations about beneficial
+ownership information, data and advocacy. Each item gets one short Markdown
+note. The skill and its readers can search the notes, cite them and follow
+the links to the originals.
+
+This folder is a catalogue, not a file store.
+
+## The convention
+
+- **One note per item**, named `YYYY-MM-DD-<publisher>-<slug>.md` (use
+  `YYYY-MM` when only the month is known). Copy [`_template.md`](_template.md).
+- **Link to the original** where it is public. If no public copy has been
+  found, say so and the date it was checked.
+- **Record the licence as the item states it.** "All rights reserved" or no
+  licence means the file is not republished here.
+- **Commit a file only when its licence clearly allows redistribution**
+  (for example CC BY or CC0). Otherwise the note is the record, and the file
+  is kept privately under the same name as the note.
+- **Webinar and conference decks are notes only**, unless the presenters
+  have published the slides themselves. Leave out presenters' personal
+  contact details.
+- **Say what the item says, and mark your own comments.** Key findings
+  quote or paraphrase the source; anything added (an error spotted, a link to
+  later events) goes under "Notes" and says so.
+
+## Index
+
+| Date | Publisher / event | Title | Countries | Type |
+|---|---|---|---|---|
+| 2026-12 | Transparency International EU | [Policy brief: public access to beneficial ownership registers in the European Union](2026-12-ti-eu-public-access-bo-registers-eu.md) | EU | Policy brief |
+| 2026-11-26 | KAKI / IICD / CIPE webinar | [International lessons: making the business case for beneficial ownership transparency](2026-11-26-kaki-cipe-business-case-for-bot.md) | GB, CL, UA, SK, US, ID | Webinar deck |
+| 2026-11-26 | KAKI / IICD / CIPE webinar | [Making ownership transparent: Philippine progress and challenges](2026-11-26-kaki-cipe-philippines-progress.md) | PH | Webinar deck |
+| 2026-11-26 | KAKI / IICD / CIPE webinar | [Beneficial ownership transparency: Indonesia's journey 2014–2026 (UNODC)](2026-11-26-kaki-cipe-unodc-indonesia-bot-2014-2026.md) | ID, ASEAN | Webinar deck |
+| 2026-09 | OpenForum Europe | [Digital Public Infrastructure in Europe: how the EU can build the capability to deliver on its digital sovereignty agenda](2026-09-ofe-dpi-europe-digital-sovereignty.md) | EU | Report |
+
+Add a row here with each new note, newest first.
