@@ -29,6 +29,7 @@ This folder is a catalogue, not a file store.
 
 | Date | Publisher / event | Title | Countries | Type |
 |---|---|---|---|---|
+| 2026-12-04 | IBA Asset Recovery Committee / World Bank–UNODC StAR | [Direct recovery of assets: the evolution of UNCAC into effective sovereign and private civil relief](2026-12-04-iba-star-direct-recovery-of-assets.md) | 39 jurisdictions | Report |
 | 2026-12 | Transparency International EU | [Policy brief: public access to beneficial ownership registers in the European Union](2026-12-ti-eu-public-access-bo-registers-eu.md) | EU | Policy brief |
 | 2026-11-26 | KAKI / IICD / CIPE webinar | [International lessons: making the business case for beneficial ownership transparency](2026-11-26-kaki-cipe-business-case-for-bot.md) | GB, CL, UA, SK, US, ID | Webinar deck |
 | 2026-11-26 | KAKI / IICD / CIPE webinar | [Making ownership transparent: Philippine progress and challenges](2026-11-26-kaki-cipe-philippines-progress.md) | PH | Webinar deck |
