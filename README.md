@@ -16,6 +16,10 @@ If the question is about who owns what — the data, tools, or policy around tha
 
 Claude reads the reference files only when a question needs them.
 
+## Library
+
+[`library/`](library/) catalogues reports, policy briefs and presentations about beneficial ownership: one short note per item, with the source link, licence, key findings and countries covered. Files are committed only when their licence allows it. See [`library/README.md`](library/README.md) for the convention.
+
 • [Release v1.19.0 - BO access status for 75 jurisdictions, 2026 regulatory context, register reuse lessons from OpenCheck](https://github.com/StephenAbbott/beneficial-ownership-data/releases/tag/v1.19.0)
 
 • [Release v1.17.0 - BODS documentation rewrite: Primer, About and Governance pages](https://github.com/StephenAbbott/beneficial-ownership-data/releases/tag/v1.17.0)
