@@ -373,6 +373,7 @@ Full case studies index: https://www.beneficialownership.co.uk/case-studies
 | TI-UK: Legitimate Interest — BVI BO | https://www.transparency.org.uk/publications/providing-legitimate-interest-access-british-virgin-islands-beneficial-ownership-data |
 | TI-UK: Legitimate Interest — Bermuda BO | https://www.transparency.org.uk/publications/providing-legitimate-interest-access-bermudas-beneficial-ownership-data |
 | TI-UK: Legitimate Interest — Cayman Islands BO | https://www.transparency.org.uk/publications/providing-legitimate-interest-access-cayman-islands-beneficial-ownership-data |
+| Advani, Poux, Powell-Smith & Summers: Catch me if you can: gaps in the Register of Overseas Entities (CAGE WP 680, Sept 2023) | https://warwick.ac.uk/fac/soc/economics/research/centres/cage/publications/workingpapers/2023/catch_me_if_you_can_gaps_in_the_register_of_overseas_entities/ |
 
 ### GODIN: Global Open Data Integration Network
 | Resource | URL |
@@ -1722,6 +1723,17 @@ TI-UK has produced a series of reports on BO transparency with particular focus 
 - **Legitimate Interest access — Cayman Islands** (https://www.transparency.org.uk/publications/providing-legitimate-interest-access-cayman-islands-beneficial-ownership-data): Same for Cayman — the world's largest offshore financial centre by assets under management.
 
 The legitimate interest series is particularly important in light of the CJEU's *Sovim* judgment (November 2022), which ruled that unrestricted public access to BO register data under AMLD5 violated GDPR. The EU's response — a legitimate interest access regime under AMLR 2024/1624 — is still being implemented; TI-UK's country-specific guidance is among the most practically useful available.
+
+### UK Register of Overseas Entities: the gaps (2023)
+
+**Advani, Poux, Powell-Smith & Summers (2023)**, "Catch me if you can: Gaps in the Register of Overseas Entities", CAGE Working Paper No. 680 (University of Warwick and LSE International Inequalities Institute, September 2023; no licence stated): https://warwick.ac.uk/fac/soc/economics/research/centres/cage/publications/workingpapers/2023/catch_me_if_you_can_gaps_in_the_register_of_overseas_entities/. It matches Companies House ROE data to HM Land Registry's Overseas Companies Ownership Data (OCOD) as of 1 August 2023.
+
+- For **71% of the 152,000 properties** in England and Wales held by overseas entities (109,000), essential BO information is missing or not public, mostly because of the law's scope rather than non-compliance.
+- **Five gaps**: failures to register (an estimated 12–17% of overseas entities; 6–9% of properties); no beneficial owners reported (10% of entities, plus 1,800 reporting only controllers); trusts (at least 27% of entities; trust data is withheld from the public, and for about 17,000 properties held by trustee entities it reaches no arm of government); unincorporated partnerships (at least 2%); and corporate beneficial owners (34% of entities), where the chain often dead-ends in another ROE entity or an unverified PSC record.
+- **No shared identifier** between the two registers, so matching is by name and country; the ECCTB's title-number requirement keeps those numbers off the public register.
+- **Ten recommendations**, including publishing title numbers, a 5% threshold, reporting share sizes, publishing trust information, nominee and trustee disclosure in the PSC register, and stating the statutory ground for a corporate beneficial owner.
+
+Library note with full findings: `library/2023-09-cage-lse-gaps-register-of-overseas-entities.md`.
 
 ---
 

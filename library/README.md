@@ -38,5 +38,6 @@ This folder is a catalogue, not a file store.
 | 2026-09 | International Tax Observatory (LSE blog summary 16 Dec 2026) | [Enforcement and evasion in beneficial ownership registers: evidence from the UK](2026-09-ito-enforcement-and-evasion-bo-registers-uk.md) | GB | Report |
 | 2026-09 | OpenForum Europe | [Digital Public Infrastructure in Europe: how the EU can build the capability to deliver on its digital sovereignty agenda](2026-09-ofe-dpi-europe-digital-sovereignty.md) | EU | Report |
 | 2026-05-05 | European Journal on Criminal Policy and Research (Tello Arista, Fazekas & Volkotrub) | [Using beneficial ownership data for systematic risk assessment in public procurement: the example of 6 European countries](2026-05-05-ejcpr-bo-data-procurement-risk-six-countries.md) | DK, EE, LV, SK, UA, GB | Article |
+| 2023-09 | CAGE Warwick / LSE International Inequalities Institute (Advani, Poux, Powell-Smith & Summers) | [Catch me if you can: gaps in the Register of Overseas Entities](2023-09-cage-lse-gaps-register-of-overseas-entities.md) | GB | Report |
 
 Add a row here with each new note, newest first.
