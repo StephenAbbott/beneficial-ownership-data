@@ -187,6 +187,8 @@ Always fetch live documentation when you need precise schema details; the standa
 | Slovakia RPVS on BODS data explorer | https://bods-data.openownership.org/source/slovakia/ |
 | Philippines PhilGEPS open data | https://philgeps.gov.ph/CmsHomePages/open-data |
 | Philippines BO reform (OO publication) | https://www.openownership.org/en/publications/implementation-of-cosp-resolution-10-6/beneficial-ownership-reform-in-the-philippines/ |
+| Tello Arista, Fazekas & Volkotrub: BO data for procurement risk assessment, 6 European countries (EJCPR, 2026, CC BY 4.0) | https://link.springer.com/article/10.1007/s10610-025-09654-9 |
+| Longobucco, Fazekas et al.: LLM embeddings of eligibility requirements as ex-ante corruption risk signal, Estonia (arXiv preprint, Dec 2026; related procurement evidence, no BO data) | https://arxiv.org/abs/2612.19432 |
 
 ### Beneficial Ownership in Extractives (EITI)
 | Resource | URL |
@@ -1253,6 +1255,19 @@ The Philippines passed the **New Government Procurement Act** (Republic Act No. 
 - PhilGEPS enhanced its Open Data Portal in October 2025, providing real-time procurement data including BO information.
 
 **Open data**: https://philgeps.gov.ph/CmsHomePages/open-data
+
+### Research evidence: do BO risk indicators work in procurement?
+
+**Tello Arista, Fazekas & Volkotrub (2026)**, "Using Beneficial Ownership Data for Systematic Risk Assessment in Public Procurement. The Example of 6 European Countries", *European Journal on Criminal Policy and Research* 32: 1211–1238, open access, CC BY 4.0 (https://doi.org/10.1007/s10610-025-09654-9). A large-scale validation of common BO risk indicators: about 8 million government contracts matched to about 11 million companies' BO records in Denmark, Estonia, Latvia, Slovakia, Ukraine and the UK, with each BO indicator correlated with established procurement corruption risk indicators in fixed-effects regressions.
+
+- **Valid**: one BO behind many companies, frequent BO changes, outlier BO age, no BO data, company age, and BOs who are PEPs (Ukraine).
+- **Mostly not valid**: indicators about the BO's country, including foreign owners and sanctioned jurisdictions. The authors suggest corrupt actors have moved from secrecy jurisdictions to nominees, brokers and domestic intermediaries.
+- **Missing BO data is the most widespread flag**: 68.3% of UK, 53.2% of Latvian, 39.0% of Slovak and 25.9% of Ukrainian contracts went to suppliers with no BO data.
+- BO data came from the Open Ownership Register's BODS bulk data (https://bods-data.openownership.org/) and national registers; procurement data from opentender.eu and Prozorro. Only Estonia's BO data had a unique identifier for the beneficial owner. Replication data: https://data.mendeley.com/datasets/s6skkpwzs6/2
+
+**Related procurement evidence (no BO data)**: Longobucco, Ravenda, Alshut, Fazekas et al. (arXiv:2612.19432, 11 Dec 2026, preprint, CC BY 4.0, https://arxiv.org/abs/2612.19432) predict single bidding before bids are submitted from the text of 4,718 Estonian tenders' eligibility requirements (the unfilled ESPD, *hankepass*), embedded with Qwen3-Embedding-8B. Embeddings lift ROC-AUC from 0.770 to 0.789, and by up to 0.25 within a sector; flagged tenders are 2.6 times likelier than random to get a single bid; zero-shot LLMs perform near chance. It is an ex-ante tender flag that could be combined with supplier BO indicators.
+
+Library notes with full findings: `library/2026-05-05-ejcpr-bo-data-procurement-risk-six-countries.md` and `library/2026-12-11-arxiv-llm-eligibility-requirements-estonia.md`.
 
 ### Entity identifiers in UK procurement data
 
