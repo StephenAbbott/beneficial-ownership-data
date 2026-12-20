@@ -37,6 +37,13 @@ This folder is a catalogue, not a file store.
 | 2026-11-26 | KAKI / IICD / CIPE webinar | [Beneficial ownership transparency: Indonesia's journey 2014–2026 (UNODC)](2026-11-26-kaki-cipe-unodc-indonesia-bot-2014-2026.md) | ID, ASEAN | Webinar deck |
 | 2026-09 | International Tax Observatory (LSE blog summary 16 Dec 2026) | [Enforcement and evasion in beneficial ownership registers: evidence from the UK](2026-09-ito-enforcement-and-evasion-bo-registers-uk.md) | GB | Report |
 | 2026-09 | OpenForum Europe | [Digital Public Infrastructure in Europe: how the EU can build the capability to deliver on its digital sovereignty agenda](2026-09-ofe-dpi-europe-digital-sovereignty.md) | EU | Report |
+| 2026-06-11 | Open Ownership, GCFFC and LSEG Risk Intelligence (taskforce report) | [Connecting ownership data: practical pathways to tackle cross-border financial crime](2026-06-11-oo-gcffc-lseg-connecting-ownership-data.md) | Global, EU, Western Balkans | Report |
 | 2026-05-05 | European Journal on Criminal Policy and Research (Tello Arista, Fazekas & Volkotrub) | [Using beneficial ownership data for systematic risk assessment in public procurement: the example of 6 European countries](2026-05-05-ejcpr-bo-data-procurement-risk-six-countries.md) | DK, EE, LV, SK, UA, GB | Article |
+| 2026-04-28 | Open Ownership (working paper) | [Leveraging shareholder data for beneficial ownership transparency](2026-04-28-oo-leveraging-shareholder-data.md) | EE, ZM | Report |
+| 2026-04-16 | Open Ownership (briefing) | [Effective access to beneficial ownership information](2026-04-16-oo-effective-access-to-bo-information.md) | Global | Policy brief |
+| 2026-01-26 | Open Ownership (working paper) | [Bridging the gap for effective asset transparency](2026-01-26-oo-bridging-the-gap-asset-transparency.md) | GB, EE, CA | Report |
+| 2025-07-10 | Open Ownership | [Describing interests: research note](2025-07-10-oo-describing-interests-research-note.md) | VG, CA, CO, GH, PH, PT, ZA, GB, ZM | Report |
+| 2025-04-14 | Open Ownership | [Understanding beneficial ownership data use](2025-04-14-oo-understanding-bo-data-use.md) | Global | Report |
+| 2023-09 | CAGE Warwick / LSE International Inequalities Institute (Advani, Poux, Powell-Smith & Summers) | [Catch me if you can: gaps in the Register of Overseas Entities](2023-09-cage-lse-gaps-register-of-overseas-entities.md) | GB | Report |
 
 Add a row here with each new note, newest first.
