@@ -374,6 +374,10 @@ Full case studies index: https://www.beneficialownership.co.uk/case-studies
 | TI-UK: Legitimate Interest — Bermuda BO | https://www.transparency.org.uk/publications/providing-legitimate-interest-access-bermudas-beneficial-ownership-data |
 | TI-UK: Legitimate Interest — Cayman Islands BO | https://www.transparency.org.uk/publications/providing-legitimate-interest-access-cayman-islands-beneficial-ownership-data |
 | Advani, Poux, Powell-Smith & Summers: Catch me if you can: gaps in the Register of Overseas Entities (CAGE WP 680, Sept 2023) | https://warwick.ac.uk/fac/soc/economics/research/centres/cage/publications/workingpapers/2023/catch_me_if_you_can_gaps_in_the_register_of_overseas_entities/ |
+| OO, GCFFC & LSEG taskforce: Connecting ownership data — interoperability (June 2026) | https://www.openownership.org/en/publications/connecting-ownership-data-practical-pathways-to-tackle-cross-border-financial-crime/ |
+| OO: Leveraging shareholder data for BO transparency, Estonia and Zambia (working paper, April 2026) | https://www.openownership.org/en/publications/leveraging-shareholder-data-for-beneficial-ownership-transparency/ |
+| OO: Effective access to BO information — designing access regimes (briefing, April 2026) | https://www.openownership.org/en/publications/effective-access-to-beneficial-ownership-information/ |
+| OO: Understanding BO data use — user research (April 2025) | https://www.openownership.org/en/publications/understanding-beneficial-ownership-data-use/ |
 
 ### GODIN: Global Open Data Integration Network
 | Resource | URL |
@@ -1474,7 +1478,7 @@ Asset classes identified as requiring representation: mining and drilling conces
 
 Key design decision: financial assets derived from legal entity ownership (shares, options, fund units) should remain as **interest types** rather than distinct asset objects, to avoid complexity. Physical assets — land, vessels, bank accounts, concessions — are the primary target for a new `assetStatement` type.
 
-See also: OO publication *Bridging the Gap* (https://www.openownership.org/en/publications/bridging-the-gap-for-effective-asset-transparency/).
+See also: OO working paper *Bridging the Gap for Effective Asset Transparency* (Maria Jofre and Tymon Kiepe, January 2026; https://www.openownership.org/en/publications/bridging-the-gap-for-effective-asset-transparency/). Comparing HM Land Registry and Estonia's land register (legal ownership and rights, joined to BO registers) with Scotland's RCI and British Columbia's LOTR (BO declarations for land), it finds joined registers can give a similar or better view where identifiers are reliable, but miss person-to-person control with no legal vehicle in between; it favours strengthening and connecting existing registers over new standalone land BO regimes. Library note: `library/2026-01-26-oo-bridging-the-gap-asset-transparency.md`.
 
 ### Feature: BODS Simplification (#737)
 
@@ -1500,7 +1504,7 @@ The ~20 existing interest types in BODS 0.4 have two core problems:
 
 Three proposed approaches under discussion: exhaustive codelist (research all disclosure regimes); hierarchical taxonomy (Ownership / Control / Benefit / Other); binary classifications (decompose rights into conveyance + exercise mechanism questions).
 
-See also: OO research note *Describing Interests* (https://www.openownership.org/en/publications/describing-interests-research-note/).
+OO research note *Describing Interests* (Tim Davies and Peter Low, July 2025; https://www.openownership.org/en/publications/describing-interests-research-note/) reviewed laws in ten jurisdictions plus FATF, AMLR and CRS (FATF guidance alone yields at least 24 interest types) and discounted an exhaustive codelist, a hierarchical codelist and classification tags. Its **preferred option** replaces `type` with an object: `title` (the local name of the interest), `class` (required, 1..n: e.g. control, economic benefit, other benefit), `mechanism` (optional, 1..n: e.g. shareholding, role, contract, arrangement, family, other) and `description`, with publishers documenting the objects their jurisdiction uses. It notes that forms often collect far less than laws define, and suggests rules to reduce chains to one indirect interest or expand them (a link to #737). Library note: `library/2025-07-10-oo-describing-interests-research-note.md`.
 
 ### Feature: Republishing, Provenance and Transformation (#464)
 
@@ -1723,6 +1727,16 @@ TI-UK has produced a series of reports on BO transparency with particular focus 
 - **Legitimate Interest access — Cayman Islands** (https://www.transparency.org.uk/publications/providing-legitimate-interest-access-cayman-islands-beneficial-ownership-data): Same for Cayman — the world's largest offshore financial centre by assets under management.
 
 The legitimate interest series is particularly important in light of the CJEU's *Sovim* judgment (November 2022), which ruled that unrestricted public access to BO register data under AMLD5 violated GDPR. The EU's response — a legitimate interest access regime under AMLR 2024/1624 — is still being implemented; TI-UK's country-specific guidance is among the most practically useful available.
+
+### Open Ownership research, 2025–2026
+
+Library notes and CC BY 4.0 PDFs for each are in `library/`.
+
+- **Understanding beneficial ownership data use** (Julie Rialet, April 2025; `library/2025-04-14-oo-understanding-bo-data-use.md`): interviews with over thirty users. Needs depend on the question, not the profession: its nature (pseudonymised data can answer quantitative questions), scale (bulk or API), scope (joining sources, hence entity resolution and identifiers) and frequency (alerts, fresh bulk files). Reframes access from *who* to *what access looks like*.
+- **Effective access to beneficial ownership information** (Julie Rialet and Tymon Kiepe, briefing, April 2026; `library/2026-04-16-oo-effective-access-to-bo-information.md`): design layered access regimes from objectives, law and user research; each layer has its users and purposes, usability features and safeguards (audit logs, protection regimes). Features of a working legitimate interest regime: holistic definition, groups predefined by activity (anyone doing journalism), foreign users included, case-by-case route, mutual recognition. Examples from Kenya and the Philippines.
+- **Leveraging shareholder data for BO transparency** (Maria Jofre and Tymon Kiepe, working paper, April 2026; `library/2026-04-28-oo-leveraging-shareholder-data.md`): in Estonia, shareholder and BO data overlap heavily (266,868 companies in both) and 88% of entities sit in fully domestic networks, but 9% have only domestic shareholders and a foreign beneficial owner. In Zambia BO data covers 104,689 of 555,809 companies, and free-text interest types made mapping uncertain.
+- **Connecting ownership data** (Andon Rumenov, Louise Russell-Prywata and Julie Rialet, June 2026; final report of the Expert Taskforce on Interoperable Beneficial Ownership Data, with GCFFC and LSEG Risk Intelligence; `library/2026-06-11-oo-gcffc-lseg-connecting-ownership-data.md`): semantic, technological and governance interoperability; five scenarios from a global register to common-format publication; nine recommendations including a minimum high-value dataset, a global BO data dictionary, LEI-linked identifiers and BODS. Calls BODS "the most mature and relevant example" of a structured BO format for interoperability, a foundational building block rather than a complete solution.
+- **Bridging the gap for effective asset transparency** (January 2026) and **Describing interests** (July 2025): see the #752 and #466 sections below.
 
 ### UK Register of Overseas Entities: the gaps (2023)
 
